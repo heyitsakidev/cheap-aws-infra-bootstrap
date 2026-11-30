@@ -26,6 +26,9 @@ bootstrap/terraform.tfstate*
 
 .terraform.tfstate.lock.info
 
+# Local editor/tool settings
+.claude/
+
 # Node (frontend builds)
 node_modules/
 

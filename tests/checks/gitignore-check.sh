@@ -11,7 +11,8 @@ cd "$TMP" && git init -q .
 fail=0
 ignored=(dev.env prod.env staging.env.local .env .env.local dev.tfvars bootstrap/terraform.tfvars
          dev.backend.hcl terraform.tfstate terraform.tfstate.backup .terraform/providers/x
-         bootstrap/terraform.tfstate modules/s3/.terraform.lock.hcl node_modules/x/index.js)
+         bootstrap/terraform.tfstate modules/s3/.terraform.lock.hcl node_modules/x/index.js
+         .claude/settings.json .claude/settings.local.json)
 kept=(sample.env scripts/sample.env .env.example sample.tfvars bootstrap/sample.tfvars
       backend.sample.hcl .terraform.lock.hcl bootstrap/.terraform.lock.hcl README.md)
 
