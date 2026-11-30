@@ -1,0 +1,40 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+bootstrap/terraform.tfstate*
+# keep the lock file in git: .terraform.lock.hcl
+
+# Environment-specific inputs (copy from the samples)
+*.tfvars
+!sample.tfvars
+!bootstrap/sample.tfvars
+*.backend.hcl
+!backend.sample.hcl
+*.env
+*.env.*
+!sample.env
+!scripts/sample.env
+!.env.example
+!*.env.example
+
+.terraform.tfstate.lock.info
+
+# Node (frontend builds)
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Per-module lock files from local testing are not needed
+modules/**/.terraform.lock.hcl
