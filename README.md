@@ -658,3 +658,7 @@ bash tests/scripts/test-upsert-secrets.sh
 powershell -NoProfile -File tests/scripts/test-upsert-secrets.ps1
 bash tests/checks/required-variables.sh
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
